@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/model/Biodata.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/dao/BiodataDAO.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Pengeluaran/PengeluaranView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/main/DailyTrackerApplication.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/LoginView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/controller/UserController.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/ToDo/ToDoView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/resources/images/Expense.png</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/dao/ToDoDAO.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/controller/AuthController.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Note/ReadNoteView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/RegisterView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/controller/BiodataController.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/utils/PasswordUtils.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/model/User.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/resources/images/Profile.png</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/DashboardView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Note/UpdateNoteView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/ToDo/UpdateToDoView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Biodata/BiodataView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/dao/UserDAO.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/controller/NoteController.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/dao/NoteDAO.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/model/Note.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/model/ToDo.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/dao/PengeluaranDAO.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/model/Pengeluaran.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/utils/DatabaseConnection.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/controller/ToDoController.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/ToDo/AddToDoView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Biodata/UpdateBiodataView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/resources/images/Notes.png</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Note/AddNoteView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Pengeluaran/AddPengeluaranView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Pengeluaran/UpdatePengeluaranView.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/controller/PengeluaranController.java</file>
+            <file>file:/Users/dzacky/Downloads/Project/PBO/Final-DailyTracker/src/view/Note/NoteView.java</file>
+        </group>
+    </open-files>
+</project-private>
